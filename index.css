@@ -1,0 +1,28 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: rgb(65, 232, 96);
+}
+h1{
+    margin-left: 39rem;
+    margin-top: 2rem;
+    text-decoration: underline;
+    color: red;
+    padding: 0.6rem;
+    border-radius: 1rem;
+}
+.container{
+    display: flex;
+    margin-top: 15rem;
+    margin-left: 25rem;
+    margin-right: 32rem;
+    padding: 0.5rem;
+    border-radius: 1rem;
+    background-color: gray;
+}
+.a{
+    font-size: 9rem;
+}
